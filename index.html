@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- PANTALLA 1: Formulario -->
+    <div id="pantallaFormulario" class="contenedor-formulario">
+        <div class="tarjeta-formulario">
+            <h2>Formulario de Investigación</h2>
+            <p>Por favor, ingresa tu nombre y presiona continuar.</p>
+            
+            <label for="inputNombre">Nombre:</label>
+            <input type="text" id="inputNombre" placeholder="Escribe tu nombre...">
+            
+            <button id="btnContinuar" class="btn-formulario">Continuar</button>
+        </div>
+    </div>
+
+    <!-- PANTALLA 2: La Carta (oculta al inicio) -->
+    <main id="pantallaCarta" class="contenedor-carta oculto">
+        <article class="hoja-carta">
+            <p class="fecha-carta">28 de diciembre de 2026</p>
+            
+            <h1>De seguro te sabes la de, el que arriega no gana, bueno, yo siempre pierdo pero al menos lo intento.</h1>
+            <p class="saludo">Querido/a <strong id="nombreCarta">Nombre</strong>,</p>
+
+            <!-- Imágenes de la carta -->
+            <div class="galeria-carta">
+                <img src="img/michiace.jpeg" alt="Recuerdo especial">
+            </div>
+
+            <div class="mensaje-carta">
+                <p>Esto te parecerá raro, demasiado, pero si me das un ratito de tú tiempo te lo agradecería.
+                Ya luego puedes ignorarme, eliminarme, funarme, etc.
+                </p>No se el porqué de muchas cosas, y tampoco de lo que llegará a pasar, pero me interesaste y aunque supe que las probabilidades serían nulas, quería conocerte más, no puedo hacer que los sentimientos sean mutuos, pero déjame decirte que con lo poco que convivimos me agradaste más, con tus comentarios todos rancios pero a la vez divertidos, tu obsesion por ace y varios de tus personajes favoritos, por el color de tú pelo, que nunca se sabe de que color amanezca o si amaneces calva algun dia.
+                </p>La verdad tengo el conocimiento que en tú mundo hay mucho que conocer si hay la posibilidad de que me des permiso de entrar.</p>
+            
+            </div>
+
+            <div class="firma-carta">
+                <p>Quedo atenta a alguna respuesta</p>
+                <strong>Báez</strong>
+            </div>
+
+            <div class="zona-audio">
+                <button id="btnMusica" class="btn-musica">Pausar música</button>
+            </div>
+        </article>
+    </main>
+
+   <!-- Video oculto: solo se escuchará el audio -->
+    <video id="musicaFondo" src="audio/video form.mp4" loop style="display: none;"></video>
+
+    <script src="script.js"></script>
+</body>
+</html>

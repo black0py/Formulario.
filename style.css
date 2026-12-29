@@ -1,0 +1,172 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f6f8;
+    color: #333333;
+    line-height: 1.6;
+}
+
+.oculto {
+    display: none;
+}
+
+/* ===========================
+   PANTALLA 1: FORMULARIO
+   =========================== */
+.contenedor-formulario {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.tarjeta-formulario {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 420px;
+    padding: 30px;
+    border-radius: 8px;
+    border-top: 6px solid #4c7aa8;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.tarjeta-formulario h2 {
+    color: #0f172a;
+    margin-bottom: 8px;
+}
+
+.tarjeta-formulario p {
+    font-size: 0.95rem;
+    color: #64748b;
+    margin-bottom: 20px;
+}
+
+.tarjeta-formulario label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.tarjeta-formulario input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    font-size: 1rem;
+}
+
+.btn-formulario {
+    background-color: #4c7aa8;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-formulario:hover {
+    background-color: #3b638a;
+}
+
+/* ===========================
+   PANTALLA 2: LA CARTA
+   =========================== */
+.contenedor-carta {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+    background-color: #fdf6f0;
+}
+
+.hoja-carta {
+    background-color: #ffffff;
+    max-width: 650px;
+    width: 100%;
+    padding: 40px;
+    border-radius: 10px;
+    border: 2px solid #e2c799;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+    font-family: 'Georgia', serif;
+    color: #3e2723;
+}
+
+.fecha-carta {
+    text-align: right;
+    font-size: 0.9rem;
+    color: #7c6254;
+    margin-bottom: 15px;
+}
+
+.hoja-carta h1 {
+    text-align: center;
+    color: #be123c;
+    margin-bottom: 20px;
+}
+
+.saludo {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+}
+
+.galeria-carta {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.galeria-carta img {
+    max-width: 100%;
+    max-height: 340px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.mensaje-carta p {
+    margin-bottom: 14px;
+    font-size: 1.05rem;
+}
+
+.firma-carta {
+    text-align: right;
+    margin-top: 30px;
+    font-size: 1.1rem;
+}
+
+.firma-carta strong {
+    display: block;
+    font-size: 1.3rem;
+    color: #be123c;
+    margin-top: 4px;
+}
+
+.zona-audio {
+    text-align: center;
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 1px dashed #e2c799;
+}
+
+.btn-musica {
+    background-color: #e2c799;
+    color: #3e2723;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    font-family: 'Segoe UI', sans-serif;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-musica:hover {
+    background-color: #d4b279;
+}
